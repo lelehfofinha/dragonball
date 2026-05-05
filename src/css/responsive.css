@@ -1,0 +1,52 @@
+@media(max-width:624px){
+
+    body{
+        display: flex;
+        flex-direction: column;
+        height: 1500px;
+        justify-content: center;
+        gap: 400px;
+        margin-bottom: 80px;
+        margin-top: -250px;
+    }
+
+    .selection-container{
+        width: 100%;
+    }
+
+    .selection-content{
+        max-width: 250px;
+    }
+
+    .char-container{
+        width: 100%;
+
+    }
+
+    .char-content{
+         width: 300px;
+    }
+    
+}
+
+@media(min-width: 625px) and (max-width: 1200px){
+
+    body{
+        display: flex;
+        flex-direction: column;
+        height: 1500px;
+        justify-content: center;
+        gap: 400px;
+        margin-bottom: 80px;
+        margin-top: -250px;
+    }
+
+    .selection-container{
+        width: 100%;
+    }
+
+    .char-container{
+        width: 100%;
+    }
+
+}
